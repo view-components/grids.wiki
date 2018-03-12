@@ -22,9 +22,9 @@ $grid = new Grid(
         ( new Column( 'actions' ) )
             ->setValueCalculator( function ( $row ) {
                 // edit   
-                $edit = link_to_route( 'items.edit', $title = 'Edit', $row->id, [ 'class' => 'btn btn-xs btn-info' ] );
+                $edit = link_to_route( 'items.edit', 'Edit', $row->id, [ 'class' => 'btn btn-xs btn-info' ] );
                 // delete
-                $delete = link_to_route( 'items.destroy', $title = 'Delete', $row->id, [
+                $delete = link_to_route( 'items.destroy', 'Delete', $row->id, [
                      'class' => 'btn btn-xs btn-danger',
                      'data-method'  => "delete",
                      'data-confirm' => "Are you sure?"] );
